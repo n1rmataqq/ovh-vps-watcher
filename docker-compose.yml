@@ -1,0 +1,22 @@
+services:
+  ovh-vps-watcher:
+    build: .
+    image: ovh-vps-watcher:latest
+    container_name: ovh-vps-watcher
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Defaults can be overridden via .env
+      OVH_SUBSIDIARY: ${OVH_SUBSIDIARY:-PL}
+      PLAN_CODES: ${PLAN_CODES:-vps-2025-model1,vps-2025-model2}
+      DATACENTERS: ${DATACENTERS:-WAW}
+      OS_KIND: ${OS_KIND:-linux}
+      CHECK_INTERVAL: ${CHECK_INTERVAL:-60}
+      NOTIFY_ON_START: ${NOTIFY_ON_START:-true}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

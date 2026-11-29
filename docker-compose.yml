@@ -9,7 +9,7 @@ services:
     environment:
       # Defaults can be overridden via .env
       OVH_SUBSIDIARY: ${OVH_SUBSIDIARY:-PL}
-      PLAN_CODES: ${PLAN_CODES:-vps-2025-model1,vps-2025-model2}
+      PLAN_CODES: ${PLAN_CODES:-vps-2027-model1}
       DATACENTERS: ${DATACENTERS:-WAW}
       OS_KIND: ${OS_KIND:-linux}
       CHECK_INTERVAL: ${CHECK_INTERVAL:-60}

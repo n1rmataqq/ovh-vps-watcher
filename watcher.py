@@ -22,12 +22,11 @@ OVH_API_BASE = "https://eu.api.ovh.com/v1"
 USER_AGENT = "ovh-vps-watcher/1.0 (+https://github.com)"
 
 # Mapping from human-friendly tariff name to OVH planCode.
-# OVH kept the "2025-model" codes for the 2026 hardware generation.
 PLAN_CODE_TO_NAME = {
-    "vps-2025-model1": "VPS-1 (4 vCore / 8 GB / 75 GB)",
-    "vps-2025-model2": "VPS-2 (6 vCore / 12 GB / 100 GB)",
-    "vps-2025-model3": "VPS-3 (8 vCore / 24 GB / 200 GB)",
-    "vps-2025-model4": "VPS-4 (12 vCore / 48 GB / 300 GB)",
+    "vps-2027-model1": "VPS-1 2027 (2 vCore / 4 GB / 40 GB)",
+    "vps-2027-model2": "VPS-2 2027 (4 vCore / 8 GB / 75 GB)",
+    "vps-2027-model3": "VPS-3 2027 (6 vCore / 12 GB / 100 GB)",
+    "vps-2027-model4": "VPS-4 2027 (8 vCore / 24 GB / 200 GB)",
 }
 
 

@@ -7,7 +7,7 @@ No OVH credentials required — uses the public availability endpoint:
 
 ```
 GET https://eu.api.ovh.com/v1/vps/order/rule/datacenter
-        ?ovhSubsidiary=PL&planCode=vps-2025-model1
+        ?ovhSubsidiary=PL&planCode=vps-2027-model1
 ```
 
 ## Quick start
@@ -47,7 +47,7 @@ All settings via `.env`:
 | `TELEGRAM_BOT_TOKEN` | _(required)_                      | from @BotFather                            |
 | `TELEGRAM_CHAT_ID`   | _(required)_                      | your personal chat id                      |
 | `OVH_SUBSIDIARY`     | `PL`                              | `PL`, `FR`, `DE`, `IE`, etc.               |
-| `PLAN_CODES`         | `vps-2025-model1,vps-2025-model2` | comma-separated                            |
+| `PLAN_CODES`         | `vps-2027-model1`         | comma-separated                            |
 | `DATACENTERS`        | `WAW`                             | `WAW`, `FRA`, `GRA`, `RBX`, ...            |
 | `OS_KIND`            | `linux`                           | `linux` or `windows` — see API quirk below |
 | `CHECK_INTERVAL`     | `60`                              | seconds, min 15                            |
@@ -75,16 +75,16 @@ the OS you actually want to install.
 If you only watched the top-level field, you'd get false-positive
 notifications when Windows is back in stock but Linux is still out.
 
-### VPS plan codes (2026 generation)
+### VPS plan codes (2027 generation)
 
-OVH kept the `2025-model` codes when refreshing the hardware in 2026.
+Current codes come from `GET /v1/order/catalog/public/vps?ovhSubsidiary=PL`.
 
-| Code              | Tariff                                      |
-|-------------------|---------------------------------------------|
-| `vps-2025-model1` | VPS-1 — 4 vCore / 8 GB / 75 GB / 400 Mbps   |
-| `vps-2025-model2` | VPS-2 — 6 vCore / 12 GB / 100 GB / 1 Gbps   |
-| `vps-2025-model3` | VPS-3 — 8 vCore / 24 GB / 200 GB / 1.5 Gbps |
-| `vps-2025-model4` | VPS-4 — 12 vCore / 48 GB / 300 GB / 2 Gbps  |
+| Code              | Tariff                                       |
+|-------------------|----------------------------------------------|
+| `vps-2027-model1` | VPS-1 — 2 vCore / 4 GB / 40 GB / 500 Mbps    |
+| `vps-2027-model2` | VPS-2 — 4 vCore / 8 GB / 75 GB / 1 Gbps      |
+| `vps-2027-model3` | VPS-3 — 6 vCore / 12 GB / 100 GB / 2 Gbps    |
+| `vps-2027-model4` | VPS-4 — 8 vCore / 24 GB / 200 GB / 3 Gbps    |
 
 ### Datacenter codes
 
